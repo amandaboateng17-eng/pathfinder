@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore careers | PathFinder</title>
+  <meta name="description" content="Browse careers by area, with the school subjects that help.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/careers.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="PathFinder logo" width="36" height="36">
+        <span>PathFinder</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quiz.html">Take the quiz</a></li>
+        <li><a href="careers.html" aria-current="page">Explore careers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch to dark theme"></button>
+        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <h1>Explore careers</h1>
+        <p class="lead">Filter by career area or search by job title. Each card lists school subjects that help.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Career list">
+      <div class="container">
+        <div class="filters">
+          <div class="field search-field">
+            <label for="search">Search careers</label>
+            <input type="search" id="search" name="search" placeholder="Try design, health or code" autocomplete="off">
+          </div>
+          <div class="filter-buttons" role="group" aria-label="Filter by career area">
+            <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All areas</button>
+            <button type="button" class="chip" data-filter="creative" data-cat="creative" aria-pressed="false">Creative</button>
+            <button type="button" class="chip" data-filter="tech" data-cat="tech" aria-pressed="false">Tech and science</button>
+            <button type="button" class="chip" data-filter="people" data-cat="people" aria-pressed="false">Helping people</button>
+            <button type="button" class="chip" data-filter="business" data-cat="business" aria-pressed="false">Business and leadership</button>
+            <button type="button" class="chip" data-filter="hands" data-cat="hands" aria-pressed="false">Hands-on and building</button>
+          </div>
+        </div>
+        <p id="result-count" class="muted" aria-live="polite"></p>
+        <div id="career-grid" class="card-grid"></div>
+        <p id="empty-state" class="empty" hidden>No careers match that search. Clear the search box or pick All areas.</p>
+        <noscript><p class="error">The career list needs JavaScript. Please turn it on in your browser settings.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>PathFinder</strong> helps teenagers explore career options. It is a guide, not a verdict. Your interests can change and so can your plan.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quiz.html">Take the quiz</a></li>
+        <li><a href="careers.html" aria-current="page">Explore careers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="small">&copy; <span id="year">2026</span> PathFinder. Built as a web development capstone project.</p>
+    </div>
+  </footer>
+</body>
+</html>

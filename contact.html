@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | PathFinder</title>
+  <meta name="description" content="Send a question or suggestion to the PathFinder team.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="PathFinder logo" width="36" height="36">
+        <span>PathFinder</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quiz.html">Take the quiz</a></li>
+        <li><a href="careers.html">Explore careers</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch to dark theme"></button>
+        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact us</h1>
+        <p class="lead">Questions, ideas, or a career you want added? Send us a message.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Contact form">
+      <div class="container contact-grid">
+        <form id="contact-form" class="form-card" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+            <p class="error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="group">I am a</label>
+            <select id="group" name="group" required aria-describedby="group-error">
+              <option value="">Choose one</option>
+              <option>Student aged 13 to 15</option>
+              <option>Student aged 16 to 18</option>
+              <option>Student aged 19 or older</option>
+              <option>Parent or guardian</option>
+              <option>Teacher or counsellor</option>
+            </select>
+            <p class="error" id="group-error"></p>
+          </div>
+          <div class="field">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10" aria-describedby="message-error message-hint"></textarea>
+            <p class="hint" id="message-hint">At least 10 characters.</p>
+            <p class="error" id="message-error"></p>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p id="form-status" class="status" role="status"></p>
+        </form>
+
+        <aside class="side-card" aria-labelledby="help-title">
+          <h2 id="help-title">Need help right now?</h2>
+          <p>If a decision about school or work is stressing you out, talk to a trusted adult, a teacher or your school counsellor. They know your situation better than any quiz does.</p>
+          <img src="images/icon-route.svg" alt="Signpost with two arrows" width="72" height="72">
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>PathFinder</strong> helps teenagers explore career options. It is a guide, not a verdict. Your interests can change and so can your plan.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quiz.html">Take the quiz</a></li>
+        <li><a href="careers.html">Explore careers</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+      <p class="small">&copy; <span id="year">2026</span> PathFinder. Built as a web development capstone project.</p>
+    </div>
+  </footer>
+</body>
+</html>

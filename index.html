@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PathFinder | Find a career that fits you</title>
+  <meta name="description" content="A free career interest quiz and career explorer for teenagers.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="PathFinder logo" width="36" height="36">
+        <span>PathFinder</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="quiz.html">Take the quiz</a></li>
+        <li><a href="careers.html">Explore careers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch to dark theme"></button>
+        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Find the route to a career that fits you.</h1>
+          <p class="lead">Answer 8 quick questions about what you enjoy. We show you the career areas that match, what to study, and which jobs to look at first.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="quiz.html">Take the quiz</a>
+            <a class="btn btn-outline" href="careers.html">Explore careers</a>
+          </div>
+          <p class="small">Free, takes about 3 minutes, and nothing you answer is saved or sent anywhere.</p>
+        </div>
+        <img class="hero-img" src="images/hero.svg" alt="A transit-style map where five coloured lines, one for each career area, run from different directions to a single point labelled you are here" width="560" height="420">
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="how-title">
+      <div class="container">
+        <h2 id="how-title">How PathFinder works</h2>
+        <ol class="steps">
+          <li class="step">
+            <img src="images/icon-quiz.svg" alt="Clipboard with a tick" width="56" height="56">
+            <h3>Take the quiz</h3>
+            <p>Pick the option you would enjoy most in each situation. There are no right or wrong answers.</p>
+          </li>
+          <li class="step">
+            <img src="images/icon-route.svg" alt="Signpost with two arrows" width="56" height="56">
+            <h3>See your routes</h3>
+            <p>Your top two career areas come with a short explanation of why they matched.</p>
+          </li>
+          <li class="step">
+            <img src="images/icon-explore.svg" alt="Magnifying glass" width="56" height="56">
+            <h3>Explore real careers</h3>
+            <p>Browse jobs in each area, with the school subjects and skills that help you get there.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section tinted" aria-labelledby="areas-title">
+      <div class="container">
+        <h2 id="areas-title">Five career areas, five routes</h2>
+        <p class="lead narrow-text">Most jobs fall into one or more of these areas. Your quiz result shows which ones you lean towards.</p>
+        <ul class="route-list" id="route-list">
+          <li class="route" data-cat="creative"><h3>Creative</h3><p>Design, media, writing, fashion. You like making things that look or sound new.</p></li>
+          <li class="route" data-cat="tech"><h3>Tech and science</h3><p>Software, data, research. You like finding out how things work.</p></li>
+          <li class="route" data-cat="people"><h3>Helping people</h3><p>Health, teaching, counselling. You like making a difference to someone's day.</p></li>
+          <li class="route" data-cat="business"><h3>Business and leadership</h3><p>Starting, managing, advising. You like plans, deals and getting people moving.</p></li>
+          <li class="route" data-cat="hands"><h3>Hands-on and building</h3><p>Engineering, trades, farming, food. You like seeing the thing you made or fixed.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tips-title">
+      <div class="container">
+        <h2 id="tips-title">Before you choose anything</h2>
+        <div class="tips">
+          <div><h3>Your first choice is not forever</h3><p>Many people change direction. Skills like communication and problem solving travel with you.</p></div>
+          <div><h3>Talk to someone who does the job</h3><p>Ask a relative, teacher or neighbour what a normal day looks like. It is often different from what you expect.</p></div>
+          <div><h3>Try before you decide</h3><p>Join a club, build a small project, volunteer for a weekend. Real experience beats guessing.</p></div>
+          <div><h3>Mix interests with strengths</h3><p>The best fit is usually something you enjoy and also get better at with practice.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <h2 id="cta-title">Ready to see where you fit?</h2>
+        <a class="btn btn-light" href="quiz.html">Start the quiz</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>PathFinder</strong> helps teenagers explore career options. It is a guide, not a verdict. Your interests can change and so can your plan.</p>
+      <ul class="footer-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="quiz.html">Take the quiz</a></li>
+        <li><a href="careers.html">Explore careers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="small">&copy; <span id="year">2026</span> PathFinder. Built as a web development capstone project.</p>
+    </div>
+  </footer>
+</body>
+</html>

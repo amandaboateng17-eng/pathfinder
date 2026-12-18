@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Career quiz | PathFinder</title>
+  <meta name="description" content="Answer 8 questions to find the career areas that match your interests.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="PathFinder logo" width="36" height="36">
+        <span>PathFinder</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quiz.html" aria-current="page">Take the quiz</a></li>
+        <li><a href="careers.html">Explore careers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch to dark theme"></button>
+        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <h1>Career interest quiz</h1>
+        <p class="lead">8 questions, about 3 minutes. Choose what you would enjoy most, even if none of the options is perfect.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Quiz">
+      <div class="container narrow">
+        <form id="quiz-form" novalidate>
+          <div id="quiz-questions"></div>
+          <noscript><p class="error">This quiz needs JavaScript. Please turn it on in your browser settings.</p></noscript>
+          <p id="quiz-error" class="error" role="alert"></p>
+          <div class="btn-row">
+            <button type="submit" class="btn btn-primary">See my results</button>
+            <button type="reset" id="quiz-reset" class="btn btn-outline">Clear answers</button>
+          </div>
+        </form>
+
+        <section id="quiz-result" class="result" aria-live="polite" tabindex="-1" hidden></section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>PathFinder</strong> helps teenagers explore career options. It is a guide, not a verdict. Your interests can change and so can your plan.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quiz.html" aria-current="page">Take the quiz</a></li>
+        <li><a href="careers.html">Explore careers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="small">&copy; <span id="year">2026</span> PathFinder. Built as a web development capstone project.</p>
+    </div>
+  </footer>
+</body>
+</html>
